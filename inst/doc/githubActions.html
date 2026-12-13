@@ -469,11 +469,11 @@ records.</p>
 act as a quality gate. In <code>darwin-eu-dev/TestGenerator</code>, the
 <code>CRAN-release-check</code> workflow only continues when the same
 <code>develop</code> commit already has successful runs for
-<code>R-CMD-check</code>, <code>R Package Tests (PostgreSQL)</code>,
-<code>R Package Tests (Spark Databricks)</code>, and
-<code>R Package Tests (SQL Server)</code>. This means the CRAN checks
-are run on a commit that has already been tested against the supported
-database backends.</p>
+<code>R-CMD-check</code>, <code>PostgreSQL Test</code>,
+<code>Spark Test</code> (local Spark SQL), and
+<code>SQL Server Test</code>. This means the CRAN checks are run on a
+commit that has already been tested against the supported database
+backends.</p>
 </div>
 
 

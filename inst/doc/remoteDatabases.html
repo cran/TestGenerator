@@ -439,14 +439,10 @@ variables.</p>
 <tr class="odd">
 <td>Databricks/Spark</td>
 <td><code>DATABRICKS_HOST</code>, <code>DATABRICKS_TOKEN</code>,
-<code>DATABRICKS_HTTPPATH</code></td>
+<code>DATABRICKS_HTTPPATH</code>, <code>DATABRICKS_USER</code></td>
 </tr>
 </tbody>
 </table>
-<p>For Databricks, TestGenerator also reads <code>DATABRICKS_USER</code>
-and <code>DATABRICKS_WORKSPACE</code> when they are set. If they are not
-set, it uses <code>token</code> as the user and
-<code>hive_metastore</code> as the workspace/catalog.</p>
 <p>For SQL Server, TestGenerator reads <code>SQL_SERVER_DRIVER</code>
 when it is set. If it is not set, it uses
 <code>ODBC Driver 18 for SQL Server</code>.</p>
@@ -466,7 +462,8 @@ this:</p>
 <span id="cb4-12"><a href="#cb4-12" tabindex="-1"></a></span>
 <span id="cb4-13"><a href="#cb4-13" tabindex="-1"></a><span class="va">DATABRICKS_HOST</span><span class="op">=</span>https://your-workspace.cloud.databricks.com</span>
 <span id="cb4-14"><a href="#cb4-14" tabindex="-1"></a><span class="va">DATABRICKS_TOKEN</span><span class="op">=</span>your-token</span>
-<span id="cb4-15"><a href="#cb4-15" tabindex="-1"></a><span class="va">DATABRICKS_HTTPPATH</span><span class="op">=</span>/sql/1.0/warehouses/your-warehouse</span></code></pre></div>
+<span id="cb4-15"><a href="#cb4-15" tabindex="-1"></a><span class="va">DATABRICKS_HTTPPATH</span><span class="op">=</span>/sql/1.0/warehouses/your-warehouse</span>
+<span id="cb4-16"><a href="#cb4-16" tabindex="-1"></a><span class="va">DATABRICKS_USER</span><span class="op">=</span>token</span></code></pre></div>
 <p>Use values that match your own database or Databricks workspace. The
 database user needs permission to create schemas, create tables, insert
 data, read data, and drop the test schema during cleanup.</p>
